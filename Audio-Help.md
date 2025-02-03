@@ -4,7 +4,7 @@ There are a few methods to get audio working when docking a Vita with the vita-u
 ![image](https://github.com/user-attachments/assets/5648ba61-50d2-4a49-90ae-b04d548b2c38)
 
 
-2. Stereo line-in on Windows with 3.5mm cable. Enable by going to Sound Settings -> More Sound Settings -> Recording -> Your Line-In -> Properties -> Listen -> Listen to this device
+2. Stereo line-in on Windows with 3.5mm cable. Enable by going to Sound Settings -> More Sound Settings -> Recording -> Your Line-In -> Properties -> Listen -> Listen to this device. Latency may be bad depending on your motherboard derivers.
 
 ![Line-In](https://github.com/user-attachments/assets/8611ce33-854b-4683-9def-e0a34f965af9)
 
