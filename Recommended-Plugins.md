@@ -1,0 +1,16 @@
+Here are some Vita plugins you may find useful when using VitaDock+:
+
+MiniVitaTV by TheOfficialFloW: https://github.com/TheOfficialFloW/MiniVitaTV
+Allows the PS Vita to run like a PS TV, enabling DualShock 4 controllers to be connected and makes games load their official PS TV control schemes. Also allows for local multiplayer in supported games. Has high incompatibility with other plugins. If it doesn't work for you then you might try the SuperVitaTV fork.
+
+VitaControl by Hydr8gon: https://github.com/Hydr8gon/VitaControl
+Allows connecting DS3, DS4, DS5, XB1, and Switch controllers. Incompatible with MiniVitaTV.
+
+PSV-VSH-Menu by joel16: https://github.com/SilentNightx/PSV-VSH-Menu/releases/tag/3.50
+Allows you to set processor states for games, overlay FPS counter, and more. Checking the FPS of a game can be helpful when using VitaDock+ so you can decide what dock mode you want to use. Safe since it doesn't allow real overclocking.
+
+PSVShell by Electry: https://github.com/Electry/PSVshell
+If you want real overclocking use this instead of PSV-VSH-Menu.
+
+Jav by cuevavirus https://store.brewology.com/vita/ahomebrew.php?brewid=763
+Remembers and applies 3.5mm jack volume so you don't have to fiddle with it when docking and undocking.
