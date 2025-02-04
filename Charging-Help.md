@@ -11,6 +11,6 @@ So we have a few options to achieve full speed charging:
 3. Another way is to use a USB-A Y cable (two males one female) that plugs into two USB3 ports on the same USB header. One side is data+power and the other is just power. When using one of these do not plug the two males into different hubs, including hubs built into the motherboard) as even a small power mismatch has the ability to cause damage.
 ![image](https://github.com/user-attachments/assets/16838cff-009e-4085-8820-5ea608cfce4e)
 
-Even when getting the full 1500mA, Vita 1000 models will not charge (they don't drain though) while turned on and at this moment it's unclear if it's an unfixable hardware limitation or a software one that could be fixed with a taihen plugin. Unsure about 2000 models.
+Even when getting the full 1500mA, Vita 1000 models will not charge over the percent they were docked at while turned on and at this moment it's unclear if it's an unfixable hardware limitation or a software one that could be fixed with a taihen plugin. Unsure about 2000 models.
 
 PSPs require between 1500mA and 2000mA depending on the model. Other than the PSP Go, it's currently unclear if you can full speed charge them over USB with this method while docked.
