@@ -9,7 +9,7 @@ There are a few methods to get audio working when docking with Xerpi's plugins o
    ![image](https://github.com/user-attachments/assets/8611ce33-854b-4683-9def-e0a34f965af9)
 
 
-3. Connect to a sound system or headphones with Bluetooth. Due to driver issues in Windows it doesn't appear possible to connect directly to the PC for Bluetooth audio. This feature requires A2DP sink support which Windows appears to have, but it only has it for smartphone class devices, and the Vita appears to be a computer class device.
+3. Connect to a sound system or headphones with Bluetooth (Vita, PSP Go only). Due to driver issues in Windows it doesn't appear possible to connect directly to the PC for Bluetooth audio. This feature requires A2DP sink support which Windows appears to have, but it only has it for smartphone class devices, and the Vita appears to be a computer class device.
 
    ![image](https://github.com/user-attachments/assets/e41ac0d3-72b9-4b8e-9ff5-8db5f9bcb4a9)
 
