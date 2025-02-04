@@ -12,3 +12,5 @@ So we have a few options to achieve full speed charging:
 ![image](https://github.com/user-attachments/assets/16838cff-009e-4085-8820-5ea608cfce4e)
 
 Even when getting the full 1500mA, Vita 1000 models will not charge while turned on and at this moment it's unclear if it's an unfixable hardware limitation or a software one that could be fixed with a taihen plugin. Unsure about 2000 models.
+
+PSPs require between 1500mA and 2000mA depending on the model. Other than the PSP Go, it's currently unclear if you can full speed charge them over USB with this method while docked.
