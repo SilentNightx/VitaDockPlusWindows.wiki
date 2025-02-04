@@ -1,4 +1,4 @@
-There are a few methods to get audio working when docking a Vita with the vita-udcd-uvc plugin on Windows:
+There are a few methods to get audio working when docking with the vita-udcd-uvc plugin on Windows:
 1. Direct 3.5mm cable to a sound system.
 
    ![image](https://github.com/user-attachments/assets/5648ba61-50d2-4a49-90ae-b04d548b2c38)
