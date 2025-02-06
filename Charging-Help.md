@@ -13,4 +13,4 @@ So we have a few options to get rid of battery drain while docked:
 
 Even when getting the full 1500mA, Vita 1000 models will not charge over the percent they were docked at while turned on and at this moment it's unclear if it's an unfixable hardware limitation or a software one that could be fixed with a taihen plugin. Unsure about 2000 models.
 
-Older PSPs may require 2000mA for full current and other than the PSP Go, it's currently unclear if you can provide full current to PSPs that have a barrel jack over USB.
+Older PSPs may require 2000mA for full current and it's currently unclear if you can provide full current to PSPs that have a barrel jack (anything other than the PSP Go) over USB.
