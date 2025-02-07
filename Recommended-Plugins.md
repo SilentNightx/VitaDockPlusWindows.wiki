@@ -1,6 +1,6 @@
 Here are some other plugins you may find useful when using VitaDock+.
 
-Vita:
+Vita
 
 MiniVitaTV by TheOfficialFloW: https://github.com/TheOfficialFloW/MiniVitaTV  
 Allows the PS Vita to run like a PS TV, enabling DualShock 4 controllers to be connected and makes games load their official PS TV control schemes. Also allows for local multiplayer in supported games. Has high incompatibility with other plugins. If it doesn't work for you then you might try the SuperVitaTV fork.
@@ -17,7 +17,7 @@ If you want real overclocking use this instead of PSV-VSH-Menu.
 Jav by cuevavirus: https://store.brewology.com/vita/ahomebrew.php?brewid=763  
 Remembers and applies 3.5mm jack volume so you don't have to fiddle with it when docking and undocking.
 
-PSP:
+PSP
 
 PSP Go has official DS3 controller Bluetooth support, other PSPs require a hardware mod like https://github.com/ste2425/PSP-Bluetooth
 
