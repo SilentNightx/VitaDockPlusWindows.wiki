@@ -8,13 +8,13 @@ Allows the PS Vita to run like a PS TV, enabling DualShock 4 controllers to be c
 VitaControl by Hydr8gon: https://github.com/Hydr8gon/VitaControl  
 Allows connecting DS3, DS4, DS5, XB1, and Switch controllers over Bluetooth. Incompatible with MiniVitaTV.
 
-ViXEn by isage https://github.com/isage/vixen
+ViXEn by isage https://github.com/isage/vixen  
 Allows connecting tons of wired controllers over USB. Incompatible with MiniVitaTV.
 
 PSV-VSH-Menu by joel16: https://github.com/SilentNightx/PSV-VSH-Menu/releases/tag/3.50  
 Allows you to set processor states for games, overlay FPS counter, and more. Safe since it doesn't allow real overclocking.
 
-PSVShellPlus by Electry and GrapheneCt: https://github.com/GrapheneCt/PSVshellPlus
+PSVShellPlus by Electry and GrapheneCt: https://github.com/GrapheneCt/PSVshellPlus  
 If you want real overclocking use this instead of PSV-VSH-Menu.
 
 Jav by cuevavirus: https://store.brewology.com/vita/ahomebrew.php?brewid=763  
@@ -27,8 +27,8 @@ PSP Go has official DS3 controller Bluetooth support, other PSPs require a hardw
 PSP Ark CFW has VSH Menu built in.
 
 # Switch
-Mission Control by ndeadly https://github.com/ndeadly/MissionControl
+Mission Control by ndeadly https://github.com/ndeadly/MissionControl  
 Adds support for non-Nintendo Bluetooth controllers
 
-Mission Control by cathery and o0Zz https://github.com/ndeadly/MissionControl
+Mission Control by cathery and o0Zz https://github.com/ndeadly/MissionControl  
 Adds support for non-Nintendo USB controllers
