@@ -1,4 +1,3 @@
-# Audio Help
 VitaDock+ Windows supports perfect automatic and extremely low latency audio using the latest WASAPI methods when used with VitaUSBStream on Vita. Because of this other methods are now obsolete but they may be useful for other systems like PSP or Switch.
 
 
