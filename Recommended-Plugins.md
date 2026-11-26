@@ -30,5 +30,5 @@ PSP Ark CFW has VSH Menu built in.
 Mission Control by ndeadly https://github.com/ndeadly/MissionControl  
 Adds support for non-Nintendo Bluetooth controllers
 
-Mission Control by cathery and o0Zz https://github.com/ndeadly/MissionControl  
+sys-con by cathery and o0Zz https://github.com/o0Zz/sys-con  
 Adds support for non-Nintendo USB controllers
