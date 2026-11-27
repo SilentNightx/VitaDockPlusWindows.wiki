@@ -6,6 +6,7 @@ MiniVitaTV by TheOfficialFloW: https://github.com/TheOfficialFloW/MiniVitaTV
 Allows the PS Vita to run like a PS TV, enabling DualShock 4 controllers to be connected and makes games load their official PS TV control schemes. Also allows for local multiplayer in supported games. Has high incompatibility with other plugins. If it doesn't work for you then you might try the SuperVitaTV fork.
 
 VitaControl by Hydr8gon: https://github.com/Hydr8gon/VitaControl  
+It's probably best to use newer forks like https://github.com/eino-six/VitaControl
 Allows connecting DS3, DS4, DS5, XB1, and Switch controllers over Bluetooth. Incompatible with MiniVitaTV.
 
 ViXEn by isage https://github.com/isage/vixen  
